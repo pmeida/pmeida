@@ -5,7 +5,7 @@ Contributor to Knative, OpenShift Serverless and cluster-api.<br />
 Past experience with AWS, Terraform...
 
 ### Activity
-📊 818 contributions | 🤝 69 repos | 📋 4 issues | ✅ 53 PRs | 🔍 69 reviews
+📊 819 contributions | 🤝 69 repos | 📋 4 issues | ✅ 53 PRs | 🔍 69 reviews
 
 ### Recent
 
