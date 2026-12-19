@@ -5,7 +5,7 @@ Contributor to Knative, OpenShift Serverless and cluster-api.<br />
 Past experience with AWS, Terraform...
 
 ### Activity
-📊 877 contributions | 🤝 77 repos | 📋 4 issues | ✅ 56 PRs | 🔍 81 reviews
+📊 878 contributions | 🤝 77 repos | 📋 4 issues | ✅ 56 PRs | 🔍 81 reviews
 
 ### Recent
 
@@ -26,4 +26,4 @@ Past experience with AWS, Terraform...
 - [LinkedIn](https://www.linkedin.com/in/pedro-almeida-17a6bb183)
 - [GitHub](https://github.com/pmeida)
 
-_Last updated: 18. December 2026_
+_Last updated: 19. December 2026_
