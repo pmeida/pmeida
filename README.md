@@ -5,16 +5,16 @@ Contributor to Knative, OpenShift Serverless and cluster-api.<br />
 Past experience with AWS, Terraform...
 
 ### Activity
-📊 883 contributions | 🤝 77 repos | 📋 4 issues | ✅ 56 PRs | 🔍 85 reviews
+📊 886 contributions | 🤝 77 repos | 📋 4 issues | ✅ 57 PRs | 🔍 86 reviews
 
 ### Recent
 
 **Pull Requests**
+- ✅ [`openshift/faas-console-plugin#347`](https://github.com/openshift/faas-console-plugin/pull/347)SRVOCF-1293: Run git hooks via core.hooksPath instead of husky shims
 - 🔄 [`openshift/faas-console-plugin#335`](https://github.com/openshift/faas-console-plugin/pull/335)SRVOCF-1165: Add on-cluster SCM and CI exploration
 - ✅ [`openshift/faas-console-plugin#309`](https://github.com/openshift/faas-console-plugin/pull/309)SRVOCF-1261: Configure func binary source for generated CI workflows
 - ✅ [`openshift/functions-operator#899`](https://github.com/openshift/functions-operator/pull/899)SRVOCF-1264: inject func binary source in plugin
 - ✅ [`openshift/faas-console-plugin#299`](https://github.com/openshift/faas-console-plugin/pull/299)SRVOCF-1173: monitoring PoC design doc
-- ✅ [`openshift/faas-console-plugin#267`](https://github.com/openshift/faas-console-plugin/pull/267)SRVOCF-1203: define backlog qualification and grooming workflow
 
 **Issues**
 - [`nektos/act#6181`](https://github.com/nektos/act/issues/6181)runner.arch returns lowercase 'arm64' instead of 'ARM64' when using -self-hosted on ARM64 hosts
@@ -26,4 +26,4 @@ Past experience with AWS, Terraform...
 - [LinkedIn](https://www.linkedin.com/in/pedro-almeida-17a6bb183)
 - [GitHub](https://github.com/pmeida)
 
-_Last updated: 21. December 2026_
+_Last updated: 22. December 2026_
